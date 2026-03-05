@@ -1,0 +1,23 @@
+# Visual Studio cache
+.vs/
+
+# Visual Studio user files
+*.vcxproj.user
+*.VC.db
+*.opendb
+*.suo
+*.user
+
+# Build folders
+Builds/VisualStudio2022/.vs/
+Builds/**/Debug/
+Builds/**/Release/
+
+# macOS junk
+.DS_Store
+
+# Compiled binaries
+*.exe
+*.dll
+*.obj
+*.pdb
